@@ -1,0 +1,8 @@
+After doing actual front end development for a bit, I'm coming back to The Odin Project.
+
+Despite how second-nature the implementing the core functionality of this is at this point, it's funny how an unfamiliar algorithm can still make you scratch your head for a bit.
+And, despite a certain level of comfort with Flexboxes, I was reminded of a basic thing - flex items expand by default along their cross axis, but not along the main axis.
+
+This has been abstracted away in what I work on day-to-day, and I rarely, if ever, come into contact with it on what I'm curretly working on.
+
+I put 0 effort into making this look good, I'm just not interested in button animations and shading and whatnot. 

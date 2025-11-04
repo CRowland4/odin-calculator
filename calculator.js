@@ -83,6 +83,7 @@ function addToScreen(text) {
 function numbersSectionButtonClicked(event) {
     if (event.target.id === 'btnClear') {
         clearEverything();
+        updateDecimalButtonStatus();
         return;
     }
 
@@ -102,6 +103,7 @@ function numbersSectionButtonClicked(event) {
     }
 
     addToScreen(number);
+    updateDecimalButtonStatus();
 }
 
 function equalsClicked() {
@@ -135,6 +137,18 @@ function operatorsSectionButtonClicked(event) {
         operand1 = result;
         addToScreen(result);
         operator = event.target.textContent;
+    }
+
+    updateDecimalButtonStatus();
+}
+
+function updateDecimalButtonStatus() {
+    const decimalButton = document.querySelector('#decimal');
+
+    if (screen.includes('.')) {
+        decimalButton.setAttribute('disabled', 'true');
+    } else {
+        decimalButton.removeAttribute('disabled');
     }
 }
 
